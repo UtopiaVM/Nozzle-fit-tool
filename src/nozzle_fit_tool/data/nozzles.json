@@ -1,0 +1,461 @@
+[
+  {
+    "id": "PT345-08",
+    "name_new": "SS0-08 HD",
+    "catalog_number": "PT345-0008",
+    "description": "PT-Nozzle HD, 0.8 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 0.8,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-10",
+    "name_new": "SS0-10 HD",
+    "catalog_number": "PT345-1548",
+    "description": "PT-Nozzle HD, 1.0 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 1,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-12",
+    "name_new": "SS0-12 HD",
+    "catalog_number": "PT345-1549",
+    "description": "PT-Nozzle HD, 1.2 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 1.2,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-14",
+    "name_new": "SS0-14 HD",
+    "catalog_number": "PT345-1555",
+    "description": "PT-Nozzle HD, 1.4 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 1.4,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-15",
+    "name_new": "SS0-15 HD",
+    "catalog_number": "PT345-1463",
+    "description": "PT-Nozzle HD, 1.5 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 1.5,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-18",
+    "name_new": "SS0-18 HD",
+    "catalog_number": "PT345-0001",
+    "description": "PT-Nozzle HD, 1.8 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 1.8,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-20",
+    "name_new": "SS0-20 HD",
+    "catalog_number": "PT345-1550",
+    "description": "PT-Nozzle HD, 2.0 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 2,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-23",
+    "name_new": "SS0-23 HD",
+    "catalog_number": "PT345-0003",
+    "description": "PT-Nozzle HD, 2.3 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 2.3,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-25",
+    "name_new": "SS0-25 HD",
+    "catalog_number": "PT345-1551",
+    "description": "PT-Nozzle HD, 2.5 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 2.5,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-27",
+    "name_new": "SS0-28 HD",
+    "catalog_number": "PT345-1552",
+    "description": "PT-Nozzle HD, 2.75 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 2.75,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-30",
+    "name_new": "SS0-30 HD",
+    "catalog_number": "PT345-0002",
+    "description": "PT-Nozzle HD, 3.0 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 3,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-32",
+    "name_new": "SS0-32 HD",
+    "catalog_number": "PT345-0005",
+    "description": "PT-Nozzle HD, 3.2 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 3.2,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-35",
+    "name_new": "SS0-35 HD",
+    "catalog_number": "PT345-0006",
+    "description": "PT-Nozzle HD, 3.5 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 3.5,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-40",
+    "name_new": "SS0-40 HD",
+    "catalog_number": "PT345-0004",
+    "description": "PT-Nozzle HD, 4.0 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 4,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT345-45",
+    "name_new": "SS0-45 HD",
+    "catalog_number": "PT345-0007",
+    "description": "PT-Nozzle HD, 4.5 mm",
+    "series_id": "ss0",
+    "outer_diameter_mm": 4.5,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT358-0040",
+    "name_new": "SD0-4015",
+    "catalog_number": "PT358-0040",
+    "description": "PT-Nozzle double, 4.0 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 4,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-0045",
+    "name_new": "SD0-4515",
+    "catalog_number": "PT358-0045",
+    "description": "PT-Nozzle double, 4.5 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 4.5,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-0050",
+    "name_new": "SD0-5015",
+    "catalog_number": "PT358-0050",
+    "description": "PT-Nozzle double, 5.0 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 5,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-1015",
+    "name_new": "SD0-1015",
+    "catalog_number": "PT358-0010",
+    "description": "PT-Nozzle double, 1.0 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 1,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-1212",
+    "name_new": "SD0-1212",
+    "catalog_number": "PT358-0112",
+    "description": "PT-Nozzle double, 1.2 mm/inner 1.2 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 1.2,
+    "inner_diameter_mm": 1.2
+  },
+  {
+    "id": "PT358-1215",
+    "name_new": "SD0-1215",
+    "catalog_number": "PT358-0125",
+    "description": "PT-Nozzle double, 1.2 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 1.2,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-1415",
+    "name_new": "SD0-1415",
+    "catalog_number": "PT358-0124",
+    "description": "PT-Nozzle double, 1.4 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 1.4,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-1515",
+    "name_new": "SD0-1515",
+    "catalog_number": "PT358-0015",
+    "description": "PT-Nozzle double, 1.5 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 1.5,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-1815",
+    "name_new": "SD0-1815",
+    "catalog_number": "PT358-0018",
+    "description": "PT-Nozzle double, 1.8 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 1.8,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-1960 BC35",
+    "name_new": "SS1-35 BC",
+    "catalog_number": "PT358-1960",
+    "description": "PE-Nozzle Penta, 3.5 mm BC",
+    "series_id": "ss1_bc",
+    "outer_diameter_mm": 3.5,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT358-1963 BC50",
+    "name_new": "SS1-50 BC",
+    "catalog_number": "PT358-1963",
+    "description": "PE-Nozzle Penta, 5.0 mm BC",
+    "series_id": "ss1_bc",
+    "outer_diameter_mm": 5,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT358-1964 BC60",
+    "name_new": "SS1-60 BC",
+    "catalog_number": "PT358-1964",
+    "description": "PE-Nozzle Penta, 6.0 mm BC",
+    "series_id": "ss1_bc",
+    "outer_diameter_mm": 6,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT358-2015",
+    "name_new": "SD0-2015",
+    "catalog_number": "PT358-0020",
+    "description": "PT-Nozzle double, 2.0 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 2,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-2020",
+    "name_new": "SD0-2020",
+    "catalog_number": "PT358-0420",
+    "description": "PT-Nozzle double, 2.0 mm/inner 2.0 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 2,
+    "inner_diameter_mm": 2
+  },
+  {
+    "id": "PT358-2315",
+    "name_new": "SD0-2315",
+    "catalog_number": "PT358-0023",
+    "description": "PT-Nozzle double, 2.3 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 2.3,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-2515",
+    "name_new": "SD0-2515",
+    "catalog_number": "PT358-0007",
+    "description": "PT-Nozzle double, 2.5 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 2.5,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-2520",
+    "name_new": "SD0-2520",
+    "catalog_number": "PT358-0620",
+    "description": "PT-Nozzle double, 2.5 mm/inner 2.0 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 2.5,
+    "inner_diameter_mm": 2
+  },
+  {
+    "id": "PT358-3015",
+    "name_new": "SD0-3015",
+    "catalog_number": "PT358-0030",
+    "description": "PT-Nozzle double, 3.0 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 3,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT358-3020",
+    "name_new": "SD0-3020",
+    "catalog_number": "PT358-0720",
+    "description": "PT-Nozzle double, 3.0 mm/inner 2.0 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 3,
+    "inner_diameter_mm": 2
+  },
+  {
+    "id": "PT358-3515",
+    "name_new": "SD0-3515",
+    "catalog_number": "PT358-0035",
+    "description": "PT-Nozzle double, 3.5 mm/inner 1.5 mm",
+    "series_id": "sd0",
+    "outer_diameter_mm": 3.5,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT390-10",
+    "name_new": "BS0-10",
+    "catalog_number": "PT390-0010",
+    "description": "PT-Nozzle long, 1.0 mm",
+    "series_id": "bs0",
+    "outer_diameter_mm": 1,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT390-12",
+    "name_new": "BS0-12",
+    "catalog_number": "PT390-0012",
+    "description": "PT-Nozzle long, 1.2 mm",
+    "series_id": "bs0",
+    "outer_diameter_mm": 1.2,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT390-15",
+    "name_new": "BS0-15",
+    "catalog_number": "PT390-0015",
+    "description": "PT-Nozzle long, 1.5 mm",
+    "series_id": "bs0",
+    "outer_diameter_mm": 1.5,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT390-18",
+    "name_new": "BS0-18",
+    "catalog_number": "PT390-0018",
+    "description": "PT-Nozzle long, 1.8 mm",
+    "series_id": "bs0",
+    "outer_diameter_mm": 1.8,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT390-20",
+    "name_new": "BS0-20",
+    "catalog_number": "PT390-0020",
+    "description": "PT-Nozzle long, 2.0 mm",
+    "series_id": "bs0",
+    "outer_diameter_mm": 2,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT390-25",
+    "name_new": "BS0-25",
+    "catalog_number": "PT390-0025",
+    "description": "PT-Nozzle long, 2.5 mm",
+    "series_id": "bs0",
+    "outer_diameter_mm": 2.5,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT390-30",
+    "name_new": "BS0-30",
+    "catalog_number": "PT390-0030",
+    "description": "PT-Nozzle long, 3.0 mm",
+    "series_id": "bs0",
+    "outer_diameter_mm": 3,
+    "inner_diameter_mm": 0
+  },
+  {
+    "id": "PT420-10",
+    "name_new": "BD0-1015",
+    "catalog_number": "PT420-0010",
+    "description": "PT-Nozzle double long, 1.0 mm",
+    "series_id": "bd0",
+    "outer_diameter_mm": 1,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT420-12",
+    "name_new": "BD0-1215",
+    "catalog_number": "PT420-0125",
+    "description": "PT-Nozzle double long, 1.2 mm",
+    "series_id": "bd0",
+    "outer_diameter_mm": 1.2,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT420-15",
+    "name_new": "BD0-1515",
+    "catalog_number": "PT420-0015",
+    "description": "PT-Nozzle double long, 1.5 mm",
+    "series_id": "bd0",
+    "outer_diameter_mm": 1.5,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT420-18",
+    "name_new": "BD0-1815",
+    "catalog_number": "PT420-0018",
+    "description": "PT-Nozzle double long, 1.8 mm",
+    "series_id": "bd0",
+    "outer_diameter_mm": 1.8,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT420-20",
+    "name_new": "BD0-2015",
+    "catalog_number": "PT420-0020",
+    "description": "PT-Nozzle double long, 2.0 mm",
+    "series_id": "bd0",
+    "outer_diameter_mm": 2,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT420-23",
+    "name_new": "BD0-2315",
+    "catalog_number": "PT420-0023",
+    "description": "PT-Nozzle double long, 2.3 mm",
+    "series_id": "bd0",
+    "outer_diameter_mm": 2.3,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT420-25",
+    "name_new": "BD0-2515",
+    "catalog_number": "PT420-0025",
+    "description": "PT-Nozzle double long, 2.5 mm",
+    "series_id": "bd0",
+    "outer_diameter_mm": 2.5,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT420-30",
+    "name_new": "BD0-3015",
+    "catalog_number": "PT420-0030",
+    "description": "PT-Nozzle double long, 3.0 mm",
+    "series_id": "bd0",
+    "outer_diameter_mm": 3,
+    "inner_diameter_mm": 1.5
+  },
+  {
+    "id": "PT420-35",
+    "name_new": "BD0-3515",
+    "catalog_number": "PT420-0035",
+    "description": "PT-Nozzle double long, 3.5 mm",
+    "series_id": "bd0",
+    "outer_diameter_mm": 3.5,
+    "inner_diameter_mm": 1.5
+  }
+]

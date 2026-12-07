@@ -1,0 +1,178 @@
+[
+  {
+    "id": "ss0",
+    "name": "SS0",
+    "length_mm": 10.6,
+    "bevel_r_mm": 0,
+    "bevel_f_mm": 0,
+    "points": [
+      {
+        "name": "outer_low",
+        "group": "outer",
+        "position_from_tip_mm": 0
+      },
+      {
+        "name": "outer_high",
+        "group": "outer",
+        "position_from_tip_mm": 1
+      },
+      {
+        "name": "outer_back",
+        "group": "outer",
+        "position_from_tip_mm": 10.6,
+        "fixed_diameter_mm": 9.0
+      }
+    ],
+    "notes": "Rechte enkele nozzle (PT345). Geometriepunten overgenomen uit 'Focus range calculation - Precitec 3.xlsx', voorheen vast op de snijkop gedefinieerd. Binnenste gat is boven (aan de top, tip wijst naar beneden) 9mm en loopt taps toe naar de nozzle-eigen diameter onderin (outer_back/outer_low).",
+    "external_profile": [
+      {"position_from_tip_mm": 0.0, "radius_mm": 2.5},
+      {"position_from_tip_mm": 8.9, "radius_mm": 13.9},
+      {"position_from_tip_mm": 10.5, "radius_mm": 13.9},
+      {"position_from_tip_mm": 10.5, "radius_mm": 5.5},
+      {"position_from_tip_mm": 15.0, "radius_mm": 5.5}
+    ],
+    "thread_pitch_mm": 0.75
+  },
+  {
+    "id": "sd0",
+    "name": "SD0",
+    "length_mm": 10.6,
+    "bevel_r_mm": 0.0,
+    "bevel_f_mm": 0.0,
+    "points": [
+      {
+        "name": "outer_low",
+        "group": "outer",
+        "position_from_tip_mm": 0.0
+      },
+      {
+        "name": "outer_high",
+        "group": "outer",
+        "position_from_tip_mm": 1.0
+      },
+      {
+        "name": "inner_low",
+        "group": "inner",
+        "position_from_tip_mm": 5.5
+      },
+      {
+        "name": "inner_high",
+        "group": "inner",
+        "position_from_tip_mm": 7.0
+      }
+    ],
+    "notes": "Rechte dubbele/insert-nozzle (PT358).",
+    "external_profile": [
+      {"position_from_tip_mm": 0.0, "radius_mm": 2.5},
+      {"position_from_tip_mm": 8.9, "radius_mm": 13.9},
+      {"position_from_tip_mm": 10.5, "radius_mm": 13.9},
+      {"position_from_tip_mm": 10.5, "radius_mm": 5.5},
+      {"position_from_tip_mm": 15.0, "radius_mm": 5.5}
+    ],
+    "thread_pitch_mm": 0.75
+  },
+  {
+    "id": "ss1_bc",
+    "name": "SS1 (BC, Penta booster)",
+    "length_mm": 10.6,
+    "bevel_r_mm": 0,
+    "bevel_f_mm": 0,
+    "points": [
+      {
+        "name": "booster_low",
+        "group": "booster",
+        "position_from_tip_mm": 1
+      },
+      {
+        "name": "booster_high",
+        "group": "booster",
+        "position_from_tip_mm": 2
+      }
+    ],
+    "notes": "Booster-cut ('Penta') nozzle (PT358 ...960/963/964). Geen eigen outer-boring: de straal loopt via de booster-boring."
+  },
+  {
+    "id": "bs0",
+    "name": "BS0",
+    "length_mm": 24.1,
+    "bevel_r_mm": 3,
+    "bevel_f_mm": 1.545,
+    "points": [
+      {
+        "name": "outer_low",
+        "group": "outer",
+        "position_from_tip_mm": 0
+      },
+      {
+        "name": "outer_high",
+        "group": "outer",
+        "position_from_tip_mm": 1
+      },
+      {
+        "name": "outer_back",
+        "group": "outer",
+        "position_from_tip_mm": 24.1,
+        "fixed_diameter_mm": 9.0
+      }
+    ],
+    "notes": "Lange, bevel-geschikte enkele nozzle (PT390), gebruikt voor bevel cutting op de V353 (zie 'Coordinate systems.txt'). Binnenste gat is boven (aan de top, tip wijst naar beneden) 9mm en loopt taps toe naar de nozzle-eigen diameter onderin (outer_back/outer_low).",
+    "external_profile": [
+      {"position_from_tip_mm": 0.0, "radius_mm": 1.543},
+      {"position_from_tip_mm": 2.409, "radius_mm": 4.484},
+      {"position_from_tip_mm": 22.4, "radius_mm": 13.7},
+      {"position_from_tip_mm": 22.6, "radius_mm": 13.9},
+      {"position_from_tip_mm": 23.8, "radius_mm": 13.9},
+      {"position_from_tip_mm": 24.0, "radius_mm": 13.7},
+      {"position_from_tip_mm": 25.0, "radius_mm": 5.4},
+      {"position_from_tip_mm": 26.0, "radius_mm": 5.0},
+      {"position_from_tip_mm": 26.5, "radius_mm": 5.5},
+      {"position_from_tip_mm": 28.0, "radius_mm": 5.5},
+      {"position_from_tip_mm": 28.5, "radius_mm": 5.0}
+    ],
+    "thread_pitch_mm": 0.0
+  },
+  {
+    "id": "bd0",
+    "name": "BD0",
+    "length_mm": 24.1,
+    "bevel_r_mm": 3,
+    "bevel_f_mm": 1.545,
+    "points": [
+      {
+        "name": "outer_low",
+        "group": "outer",
+        "position_from_tip_mm": 0
+      },
+      {
+        "name": "outer_high",
+        "group": "outer",
+        "position_from_tip_mm": 1
+      },
+      {
+        "name": "inner_low",
+        "group": "inner",
+        "position_from_tip_mm": 5.5
+      },
+      {
+        "name": "inner_high",
+        "group": "inner",
+        "position_from_tip_mm": 7
+      }
+    ],
+    "notes": "Lange, bevel-geschikte dubbele/insert-nozzle (PT420).",
+    "external_profile": [
+      {"position_from_tip_mm": 0.0, "radius_mm": 1.543},
+      {"position_from_tip_mm": 2.409, "radius_mm": 4.484},
+      {"position_from_tip_mm": 22.4, "radius_mm": 13.7},
+      {"position_from_tip_mm": 22.6, "radius_mm": 13.9},
+      {"position_from_tip_mm": 23.8, "radius_mm": 13.9},
+      {"position_from_tip_mm": 24.0, "radius_mm": 13.7},
+      {"position_from_tip_mm": 25.0, "radius_mm": 5.4},
+      {"position_from_tip_mm": 26.0, "radius_mm": 5.0},
+      {"position_from_tip_mm": 26.5, "radius_mm": 5.5},
+      {"position_from_tip_mm": 28.0, "radius_mm": 5.5},
+      {"position_from_tip_mm": 28.5, "radius_mm": 5.0}
+    ],
+    "thread_pitch_mm": 0.0
+  }
+]

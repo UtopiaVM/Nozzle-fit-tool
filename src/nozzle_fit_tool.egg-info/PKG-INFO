@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: nozzle-fit-tool
+Version: 0.1.0
+Summary: Berekent of een laserstraal in een snijnozzle past (focusrange t.o.v. nozzle-geometrie).
+Requires-Python: >=3.11
+Requires-Dist: nicegui>=1.4
+Requires-Dist: plotly>=5.20
+Requires-Dist: pywebview>=5.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: pyinstaller>=6.0; extra == "dev"

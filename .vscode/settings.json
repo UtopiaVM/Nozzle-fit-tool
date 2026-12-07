@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^python -c \"\nimport openpyxl\npath = r'C:\\\\Users\\\\t\\.alblas\\\\Downloads\\\\Focus range calculation - Precitec 3\\.xlsx'\nwb_data = openpyxl\\.load_workbook\\(path, data_only=True\\)\nwb_formula = openpyxl\\.load_workbook\\(path, data_only=False\\)\nout = \\[\\]\nfor ws_name in wb_data\\.sheetnames:\n    ws_d = wb_data\\[ws_name\\]\n    ws_f = wb_formula\\[ws_name\\]\n    out\\.append\\('='\\*100\\)\n    out\\.append\\('SHEET: ' \\+ ws_name \\+ ' dims: ' \\+ ws_d\\.dimensions\\)\n    out\\.append\\('='\\*100\\)\n    for row in ws_d\\.iter_rows\\(\\):\n        for cell in row:\n            fcell = ws_f\\.cell\\(row=cell\\.row, column=cell\\.column\\)\n            val = cell\\.value\n            formula = fcell\\.value\n            if val is None and formula is None:\n                continue\n            if formula != val:\n                out\\.append\\(f'\\{cell\\.coordinate\\}: value=\\{val!r\\} \\| formula=\\{formula!r\\}'\\)\n            else:\n                out\\.append\\(f'\\{cell\\.coordinate\\}: value=\\{val!r\\}'\\)\nwith open\\(r'C:\\\\Users\\\\t\\.alblas\\\\Downloads\\\\xlsx_dump\\.txt', 'w', encoding='utf-8'\\) as f:\n    f\\.write\\(chr\\(10\\)\\.join\\(out\\)\\)\nprint\\('done', len\\(out\\)\\)\n\" 2>&1 \\| Select-String -NotMatch \"UserWarning\\|warn\\\\\\(\"\n$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

@@ -1,0 +1,13 @@
+At Voortman we have different laser machines; V353, V912, V342 and V845. Each machine has different configurations. Currently they can be seperated by machine type (e.g. V353), cutting head (e.g. Precitec, Coherent or Raytools) and laser source (e.g. IPG or Max Photonics) and maxmimum power (e.g. 6kW, 12kW, 20kW or 40kW). Not every combination is an actual configuration.
+
+I need a format to describe these configurations. I need some unique name that can be used as internal reference. I need some free descriptor, the machine type and a laser source object and cutting head object. 
+
+Additionally I Also need a list field where the supported nozzle series can be included (e.g. [SD1, BS0]). These are explicitely stated for a specific machine such that new addition are not automatically added. These are machine-wide so a general machine object might be useful for this purpose and that can be overridden by specific configurations. Unless this is the only reason to make a machine type just keep it in the configurations themselves.
+
+The laser source object must contain the manufacturer, the specific series, the maximum power and some additional values used in calculations: fiber diameter, wavelength and Beam parameter Product 86% (BPP 86%).
+
+The cutting head object must contain the manufacturer, the specific series, the magnification and focus range. For the current cutting heads there is one challenge: one manufacturer has a fixed magnification and a variable focus within a range, while another has a variable magnification and a focus range that depends on the selected magnification. The edges of the available focus range of the latter can be described by two formulas. on the lower magnifications side it describes the minimum focus and on the maxmimum magnifications side it describes the maximum focus.
+
+The cutting head also needs a property where the distance between the tip of the ceramic and the 0-focus position can be stored. In case an adapter is used, the distance between the 0-focus and the tip of the adapter is used instead.
+
+Then we also need a seperate file where we can keep track of the configurations of the  customers. This is a simple connection between the customer name and the unique name.

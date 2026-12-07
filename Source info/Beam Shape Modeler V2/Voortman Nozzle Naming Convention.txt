@@ -1,0 +1,11 @@
+At Voortman a specific convention is used to name the different nozzles. This will be described in the following paragraphs:
+
+The name consists of two, sometimes three parts. The first and second part are seperated by a dash-symbol (-). The second part can be followed by a space and then a suffix consisting of two letters. This suffix is the third part.
+
+The first part contains two letters followed by a digit. The first letter can be either 'S' or 'B' and stands for Straight or Bevel respectively. A bevel nozzle is suitable for bevel cutting. The second letter can be either 'S' or 'D' which stand for Single or Double respectively. A double nozzle has a so-called 'insert'. The digit is a number between 0 and 9. This number is to make a distinction between nozzles that have the same name but are different (e.g. geometrically different). This first part is also called a 'series' e.g. SD0-series. It can be used when the second part is not important or to indicate the group of these nozzles.
+
+The second part contains two numbers at the minimum and four at the maximum. The first two numbers are the outer diameter of the nozzle in tenths of milimeters rounded up. This means that a nozzle with outer diameter 4.5mm becomes '45' and 2.75mm becomes '28'. The last two numbers are only added when it is a double nozzle. These indicate the inner diameter of the nozzle, so the inner diameter of the insert. This follows the same scheme as the other two numbers.
+
+After a space there can be a suffix. This suffix can be for example HD, BC or CP. In this case 'HD' means High Density, 'BC' means Booster Cut and 'CP' means Chrome-plated. Not all nozzles will have the suffix or will only appear for specific nozzle series (e.g. SS0-XX always has HD). These are moreso to make it easier to identify them based on visual features (markings or shape).
+
+An example: SD1-1815 is a straigth nozzle with an insert (double), where the outer diameter is 1.8mm and the inner diameter (the insert) is 1.5mm. SS1-50 BC is a straight nozzle without insert and specifically a booster cut nozzle.

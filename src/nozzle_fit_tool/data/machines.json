@@ -1,0 +1,38 @@
+[
+  {
+    "id": "v342",
+    "name": "V342",
+    "focus_reference": "nozzle_tip",
+    "supported_nozzle_series": ["ss0", "sd0", "ss1_bc", "bs0", "bd0"],
+    "supported_cutting_heads": ["precitec-procutter-2.0"],
+    "supported_laser_sources": ["generic-1080nm-6mmmrad"],
+    "notes": "Focuspositie wordt op deze machine ingesteld t.o.v. de onderkant (tip) van de nozzle. Ondersteunt bevel cutting; dTCP = nozzle gap (geen R/F-correctie, want focus is niet t.o.v. de plaat)."
+  },
+  {
+    "id": "v353",
+    "name": "V353",
+    "focus_reference": "plate",
+    "supported_nozzle_series": ["ss0", "sd0", "ss1_bc", "bs0", "bd0"],
+    "supported_cutting_heads": ["precitec-procutter-2.0"],
+    "supported_laser_sources": ["generic-1080nm-6mmmrad"],
+    "notes": "Focuspositie wordt op deze machine ingesteld t.o.v. de bovenkant van de plaat. Bij bevel cutting wordt dTCP berekend uit de nozzle gap met de R/F-formule (BS0-/BD0-series)."
+  },
+  {
+    "id": "v845",
+    "name": "V845",
+    "focus_reference": "nozzle_tip",
+    "supported_nozzle_series": ["ss0", "sd0", "ss1_bc", "bs0", "bd0"],
+    "supported_cutting_heads": ["precitec-procutter-2.0"],
+    "supported_laser_sources": ["generic-1080nm-6mmmrad"],
+    "notes": "Focuspositie wordt op deze machine ingesteld t.o.v. de onderkant (tip) van de nozzle. Eigen nozzle/kop, bevelen alleen over de B-as (2D gelijk aan V342); dTCP = nozzle gap (geen R/F-correctie)."
+  },
+  {
+    "id": "v912",
+    "name": "V912",
+    "focus_reference": "plate",
+    "supported_nozzle_series": [],
+    "supported_cutting_heads": [],
+    "supported_laser_sources": [],
+    "notes": "PLACEHOLDER: machine nog niet eerder gemodelleerd in deze tool. focus_reference en toegestane nozzle-series/snijkoppen/laserbronnen zijn niet geverifieerd - graag controleren en aanvullen."
+  }
+]

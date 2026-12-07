@@ -1,0 +1,13 @@
+A nozzle series as described in the Voortman Nozzle Convention (e.g. SD0-, or BS1-series) has an unique shape. The overal shape within a series is the same and some points of this geometry are the same, but some dimensions are different. These are the inner and outer dimensions. Within the series the outer diameter will be at the same y-position, but have a different x-position. The same for the inner diameter.
+
+I need some definition to capture the geometry of a nozzle series as points in x and y coordinates while also having the freedom to define the x-position for a specific nozzle based on the diameter it specifies. This can be either through definition in the code or through a predefined convention. This choice/convention must be documented somewhere as functions that will work with this geometry also need to be aware of this convention and how to use it.
+
+The points described above are required to calculate the maximum and minimum focus positions. These points therefore mostly define the internal geometry.
+
+There is also an external geometry that has to be defined. There is a formula to calculate the dTCP for a specific nozzle gap. This formula depends on a straight line segment that transitions into a radius. The factors for this formula are R and F. These two factors also have to be stored for each nozzle-series that are for bevel cutting.
+
+Each nozzle series also has a specific nozzle length that needs to be a field.
+
+Then I also need to have some list where I can document the name of the nozzle and the outer (and inner if applicable) diameter.
+
+Come up with a definition for this nozzle.

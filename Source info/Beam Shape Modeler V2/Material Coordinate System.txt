@@ -1,0 +1,2 @@
+The material coordinate system is as follows:
+The x-axis is on top of the material surface. The y-axis is positive towards the top. The origin is in the intersection between the optical axis of the laser cutting head and the material top surface (x-axis).

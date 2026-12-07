@@ -1,0 +1,1 @@
+The Cutting Head Coordiante system has its origin at the end of the ceramic. The y-axis is along the optical axis of the laser beam. Towards the material is negative, towards inside the cutting head is positive. The origin lies at the end of the cutting head ceramic.

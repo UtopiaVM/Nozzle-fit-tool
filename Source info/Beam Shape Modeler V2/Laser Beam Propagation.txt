@@ -1,0 +1,27 @@
+mm = milimeter
+nm = nanometer
+um = micrometer
+mrad = miliradians
+
+Beam Parameter Product 86% (BPP_86%): defines the beam parameter product of the unfocused laser beam where 86% of the radiation is located. Its units are [mm*mrad]. A typical value is between 3 and 6.00 mm*mrad. This is specified by the laser source.
+
+Beam Parameter Product 99% (BPP_99%): is a derived property of the BPP-86%. For a Gaussian laser beam it is calculated by multiplying BPP-99% with 1.517.
+
+wavelength: the wavelength of the laser radiation as defined by the laser source. Its units are [nm]. For a fiber laser typical values are between 1065 and 1080 nm.
+
+fiber diameter (d_fiber): the diameter of the laser fiber. Its units are [nm]. A typical value is between 50 and 200 um. This is specified by the laser source.
+
+beam quality (M_squared, M^2): indicates the divergence of the beam. It can be derived from the (BPP_99%)/(wavelength/PI). Its is a dimensionless number. The lower the better. It can not go below 1.
+
+rayleigh range (z_r): is the distance from the beam waist to the point where the beam area has doubled, or equivalently where the beam radius has increased by a factor of 2\sqrt{2}2​. This is derived from the magnification, fiber diameter, wavelength and M_squared: PI*(magnification*d_fiber/2)^2/(wavelength*M_squared). Its unit is [mm]
+
+magnification (M): the magnification is the factor between the width of the waist of the focused laser beam with respect to the fiber diameter. It is a dimensionless number. It is specified by the cutting head. Some cutting heads have a fixed magnification, others variable within a range. Typically this value is between 1.5 and 5.
+
+Laser beam waist (w_0): is the smallest diameter of the focused laser beam. Its units are [mm] and is calculated w_0 = (magnification*d_fiber)
+
+The width of a focused Gaussian laser beam at position z with respect to it's waist position z_0 is described by the following formula:
+
+w(z)=(w_0*sqrt(1+(z/z_r)^2))
+the radius r(z) is w(z)/2.
+
+Take care of units while calculating these formulae and convert units where neccessary.

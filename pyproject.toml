@@ -1,0 +1,20 @@
+[project]
+name = "nozzle-fit-tool"
+version = "0.1.0"
+description = "Berekent of een laserstraal in een snijnozzle past (focusrange t.o.v. nozzle-geometrie)."
+requires-python = ">=3.11"
+dependencies = [
+    "nicegui>=1.4",
+    "plotly>=5.20",
+    "pywebview>=5.0",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pyinstaller>=6.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

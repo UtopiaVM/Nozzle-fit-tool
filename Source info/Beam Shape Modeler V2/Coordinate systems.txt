@@ -1,0 +1,16 @@
+There are three coordinate systems. Two have been described in Nozzle Coordinate System.txt and Material Coordinate System.txt.
+
+The conversion can be done as follows:
+
+Straight (non-bevel) cutting - 
+The nozzle gap is a process parameter and known. This allows conversion between Nozzle and Material coordinate systems. Combining the nozzle gap with the length of the nozzle this allows conversion between nozzle, cutting head and material coordinate system.
+
+Bevel cutting - 
+For bevel cutting the V353 machines use a different system. The nozzle gap is the minimum distance between the material and the nozzle. The distance along the optical axis between the tip of the nozzle and where the optical axis intersects the material top surface is called 'dTCP'. The relation between the dTCP and the nozzle gap is the following for BS0-series and BD0-series nozzles: 
+
+nozzle gap  =  (Clearance + R)/cos(α) + F*tan(α) - R
+where,
+Clearance       Smallest distance between nozzle and plate      From cut chart
+R               Radius of nozzle geometry                       From nozzle geometry
+F               Distance to radius of nozzle geometry           From nozzle geometry
+α               Bevel cutting angle                             From cut chart

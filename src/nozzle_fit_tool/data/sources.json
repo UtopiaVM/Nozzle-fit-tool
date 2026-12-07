@@ -1,0 +1,13 @@
+[
+  {
+    "id": "generic-1080nm-6mmmrad",
+    "name": "Fiber laser 1080 nm, BPP 6 mm*mrad (86%)",
+    "manufacturer": "Onbekend (generiek)",
+    "series": "",
+    "max_power_kw": 0,
+    "wavelength_nm": 1080,
+    "bpp_86_mm_mrad": 6,
+    "fiber_diameter_um": 150,
+    "notes": "Overgenomen uit 'Focus range calculation - Precitec 3.xlsx'. Placeholder: vul manufacturer/series/max_power_kw in voor een echte bron (bv. IPG, Max Photonics), of voeg nieuwe bronnen toe. BPP_99%/BPP_86% is nu een vaste fysieke constante (1.517), niet meer per bron instelbaar."
+  }
+]
